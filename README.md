@@ -46,6 +46,8 @@ Look for an explicit user and problem, visible assumptions, a limited first step
 
 Already have project instructions? Follow the [step-by-step merge guide](./guides/add-to-existing-instructions.md) to preserve conventions, resolve conflicts, and test the result.
 
+Picking an agent first? [Ruling](https://ruling.so/categories/coding-agents) compares Claude Code, Codex, Copilot, and other coding agents side by side (pricing, platforms, community reviews).
+
 ## See the thinking in practice
 
 These are **illustrative worked examples**, not model transcripts or measured performance claims.
